@@ -94,7 +94,7 @@ a{color:inherit;pointer-events:auto}
     es: { place: 'El Obelisco, Buenos Aires', year: 'Feliz 2027', t: 'Tu foto de la medianoche', p: 'Lista para entregar. Es la imagen que va a recibir tu docente. Para sacar otra, mirá la medianoche de nuevo desde otra vista.', done: 'Tu foto de la medianoche', teacher: 'La foto de medianoche del estudiante', none: 'El estudiante todavía no entregó una foto', alt: 'El Obelisco a la medianoche, 00:00' }
   };
   const words = () => W[document.documentElement.lang === 'es' ? 'es' : 'en'];
-  let mode = 'live', photo = '', touched = false, prev = null, prevAt = 0, due = 0;
+  let mode = 'live', photo = '', touched = false, prev = null, prevAt = 0, due = 0, scene = 0;
 
   function paint() {
     const w = words(), empty = mode === 'empty';
@@ -132,9 +132,14 @@ a{color:inherit;pointer-events:auto}
     requestAnimationFrame(watch);
     if (!window.__x || !document.body.classList.contains('ready')) return;
     const sec = window.__x.sec;
-    if (prev !== null && prev > 0 && sec <= 0 && Math.abs(prev - sec - (now - prevAt) / 1000) < 1) due = window.__x.clock + 1.6;   /* the fireworks leave at 00:00 and open 1.6 s later, in the scene's own time (it runs slower on a slow computer) */
+    if (prev !== null && prev > 0 && sec <= 0 && Math.abs(prev - sec - (now - prevAt) / 1000) < 1) { due = now + 1600; scene = window.__x.clock + 1.6; }   /* the fireworks leave at 00:00 and open 1.6 s later */
     if (sec > 0) due = 0;
-    if (due && window.__x.clock >= due) { due = 0; midnight(); }
+    if (due && now >= due) {
+      due = 0;
+      const x = window.__x;                   /* on a slow computer the scene is behind the clock: move it on to the fireworks */
+      while (x.clock < scene) { x.clock = Math.min(scene, x.clock + .3); x.tick(.1); }
+      midnight();
+    }
     prev = sec; prevAt = now;
   }
   requestAnimationFrame(watch);
