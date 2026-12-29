@@ -46,6 +46,14 @@ a{color:inherit;pointer-events:auto}
 .ready #wait{opacity:0}
 @media(max-width:640px){button{padding:0 12px}.bar{gap:8px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* final photo at 00:00 */
+#shot{position:fixed;z-index:5;right:clamp(16px,3vw,40px);top:84px;width:clamp(170px,25vw,320px);margin:0;background:#f6f1e7;color:#0a142c;padding:8px 8px 10px;border-radius:6px;box-shadow:0 8px 30px #0009}
+#shot[hidden]{display:none}#shot img{display:block;width:100%;height:auto;border-radius:2px}
+#shot b{display:block;font-weight:700;font-size:16px;margin-top:8px}#shot span{display:block;font-size:14px;line-height:1.35}
+.review main,.review>canvas,.review #real,.review #wait{display:none!important}
+.review #shot{inset:0;width:auto;background:#060d20;color:#f6f1e7;border-radius:0;box-shadow:none;padding:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.review #shot img{width:auto;max-width:100%;max-height:calc(100vh - 100px)}.review #shot b{font-size:22px}
+.review #shot img:not([src]){display:none}
 </style>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"}}</script>
 </head>
@@ -73,6 +81,77 @@ a{color:inherit;pointer-events:auto}
     <p style="margin:12px 0 0"><small><span id="n1">Unofficial model. Map data © </span><a href="https://www.openstreetmap.org/copyright" id="n2">OpenStreetMap contributors</a><span id="n3">. Photo: </span><a href="https://commons.wikimedia.org/wiki/File:CABA_-_Avenida_9_de_Julio_by_night.jpg">Fernando</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><span id="n4">, resized</span></small></p>
   </div>
 </main>
+<figure id="shot" hidden aria-live="polite"><img id="shotImg" alt=""><figcaption><b id="shotT"></b><span id="shotP"></span></figcaption></figure>
+<script>
+/* Final photo: when the clock reaches 00:00 the scene is photographed, sent to MyLemida as the
+   student's answer, and shown to the student. The teacher and a returning student see the same photo.
+   Nothing is sent before 00:00. */
+(() => {
+  if (window.parent === window) return;     /* the public page stays as it is: this runs only inside MyLemida */
+  const $ = id => document.getElementById(id);
+  const W = {
+    en: { place: 'The Obelisco, Buenos Aires', year: 'Happy 2027', t: 'Your midnight photo', p: 'Ready to submit. This is the picture your teacher will get. For another one, watch midnight again from a different view.', done: 'Your midnight photo', teacher: "The student's midnight photo", none: 'The student has not submitted a photo yet', alt: 'The Obelisco at midnight, 00:00' },
+    es: { place: 'El Obelisco, Buenos Aires', year: 'Feliz 2027', t: 'Tu foto de la medianoche', p: 'Lista para entregar. Es la imagen que va a recibir tu docente. Para sacar otra, mirá la medianoche de nuevo desde otra vista.', done: 'Tu foto de la medianoche', teacher: 'La foto de medianoche del estudiante', none: 'El estudiante todavía no entregó una foto', alt: 'El Obelisco a la medianoche, 00:00' }
+  };
+  const words = () => W[document.documentElement.lang === 'es' ? 'es' : 'en'];
+  let mode = 'live', photo = '', touched = false, prev = null, prevAt = 0, due = 0;
+
+  function paint() {
+    const w = words(), empty = mode === 'empty';
+    if (photo && !empty) $('shotImg').src = photo; else $('shotImg').removeAttribute('src');
+    $('shotImg').alt = w.alt;
+    $('shotT').textContent = empty ? w.none : mode === 'teacher' ? w.teacher : mode === 'done' ? w.done : w.t;
+    $('shotP').textContent = mode === 'live' ? w.p : '';
+    $('shot').hidden = !photo && !empty;
+    document.body.classList.toggle('review', mode !== 'live');
+  }
+  new MutationObserver(paint).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+
+  function take() {
+    const c = $('c'), k = Math.min(1, 960 / Math.max(c.width, c.height)), o = document.createElement('canvas');
+    o.width = Math.round(c.width * k); o.height = Math.round(c.height * k);
+    window.__x.tick(0);                       /* draw and copy in the same step, or the 3D canvas reads as black */
+    const g = o.getContext('2d'), u = Math.max(20, o.width * .075), m = o.width * .03, w = words();
+    g.drawImage(c, 0, 0, o.width, o.height);
+    g.textBaseline = 'top'; g.fillStyle = '#f6f1e7'; g.shadowColor = '#000c'; g.shadowBlur = u * .3;
+    const font = (n, px) => { g.font = n + ' ' + px + 'px "Hanken Grotesk",Arial,sans-serif'; };
+    font(500, u * .3); g.fillText(w.place, m, m);
+    font(300, u); g.fillText('00:00', m, m + u * .45);
+    font(500, u * .42); g.fillText(w.year, m, m + u * 1.5);
+    let q = .8, url; do { url = o.toDataURL('image/jpeg', q); q -= .1; } while (url.length > 160000 && q > .3);
+    return url;
+  }
+  function midnight() {
+    try { photo = take(); } catch (e) { console.error('photo', e); return; }
+    paint();
+    parent.postMessage({ type: 'answer', value: { kind: 'creation', title: words().place, completed: true, score: 100, creation: { drawing: photo, fields: { clock: '00:00' } } } }, '*');
+  }
+  /* only a clock that really ran down to zero counts: not a page opened after midnight, not a change of midnight */
+  function watch(now) {
+    if (mode !== 'live') return;
+    requestAnimationFrame(watch);
+    if (!window.__x || !document.body.classList.contains('ready')) return;
+    const sec = window.__x.sec;
+    if (prev !== null && prev > 0 && sec <= 0 && Math.abs(prev - sec - (now - prevAt) / 1000) < 1) due = window.__x.clock + 1.6;   /* the fireworks leave at 00:00 and open 1.6 s later, in the scene's own time (it runs slower on a slow computer) */
+    if (sec > 0) due = 0;
+    if (due && window.__x.clock >= due) { due = 0; midnight(); }
+    prev = sec; prevAt = now;
+  }
+  requestAnimationFrame(watch);
+
+  for (const n of ['pointerdown', 'keydown']) addEventListener(n, () => { touched = true; }, true);
+  addEventListener('message', e => {
+    const d = e.data; if (!d || d.type !== 'init') return;
+    let v = d.value; if (typeof v === 'string') { try { v = JSON.parse(v); } catch { v = null; } }
+    const pic = v && v.creation && v.creation.drawing, ok = typeof pic === 'string' && pic.startsWith('data:image/');
+    if (d.context && d.context.mode === 'teacher-review') { if (ok) { photo = pic; mode = 'teacher'; } else if (mode !== 'teacher') mode = 'empty'; }
+    else if (ok && !touched) { photo = pic; mode = 'done'; }
+    else return;
+    window.requestAnimationFrame = () => 0;   /* stop the 3D scene: only the photo is needed now */
+    paint();
+  });
+})();
+</script>
 <script src="data.js"></script>
 <script type="module" src="main.js"></script>
 </body>
