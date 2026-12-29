@@ -127,11 +127,11 @@ a{color:inherit;pointer-events:auto}
     parent.postMessage({ type: 'answer', value: { kind: 'creation', title: words().place, completed: true, score: 100, creation: { drawing: photo, fields: { clock: '00:00' } } } }, '*');
   }
   /* only a clock that really ran down to zero counts: not a page opened after midnight, not a change of midnight */
-  function watch(now) {
+  function watch() {
     if (mode !== 'live') return;
     requestAnimationFrame(watch);
-    if (!window.__x || !document.body.classList.contains('ready')) return;
-    const sec = window.__x.sec;
+    if (!window.__x) return;
+    const sec = window.__x.sec, now = performance.now();   /* read together, so a frozen page does not lose midnight */
     if (prev !== null && prev > 0 && sec <= 0 && Math.abs(prev - sec - (now - prevAt) / 1000) < 1) { due = now + 1600; scene = window.__x.clock + 1.6; }   /* the fireworks leave at 00:00 and open 1.6 s later */
     if (sec > 0) due = 0;
     if (due && now >= due) {
