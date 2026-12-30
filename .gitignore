@@ -1,0 +1,7 @@
+pages/
+build/
+NOTES-local.md
+out/*
+!out/cam64.npy
+__pycache__/
+node_modules/

@@ -1,0 +1,18 @@
+// node tools/clicks.cjs [url] : every button, the language, the clock's target; headless, muted
+const {chromium}=require('C:/Dev/_rjukan-frozen11/node_modules/playwright'),http=require('http'),fs=require('fs'),path=require('path');
+const T={'.html':'text/html','.js':'text/javascript','.jpg':'image/jpeg'};
+const S=http.createServer((q,r)=>{const f=path.join(__dirname,'../site',q.url.split('?')[0]==='/'?'index.html':q.url.split('?')[0]);fs.readFile(f,(e,b)=>{if(e){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':T[path.extname(f)]||'text/plain'});r.end(b)})}).listen(0,async()=>{
+const url=process.argv[2]||'http://localhost:'+S.address().port+'/';let bad=0;const ok=(n,v,x='')=>{if(!v)bad++;console.log(v?'PASS':'FAIL',n,x)};
+const b=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--mute-audio','--use-angle=d3d11','--enable-gpu','--ignore-gpu-blocklist']});
+const run=async(tz,loc,full)=>{const c=await b.newContext({viewport:{width:1366,height:768},timezoneId:tz,locale:loc}),p=await c.newPage(),er=[];p.on('pageerror',e=>er.push(e.message));p.on('console',m=>m.type()==='error'&&er.push(m.text().slice(0,200)));p.on('response',r=>r.status()>=400&&er.push(r.status()+' '+r.url()));
+await p.goto(url);await p.waitForSelector('body.ready',{timeout:30000});const J=f=>p.evaluate(f),tx=s=>p.textContent(s);
+await p.click('[data-zone=bue]');ok(tz+' Buenos Aires midnight',await J(()=>window.__x.target)===Date.UTC(2027,0,1,3));await p.click('[data-zone=me]');const exp={'Asia/Jerusalem':Date.UTC(2026,11,31,22),'America/Argentina/Buenos_Aires':Date.UTC(2027,0,1,3)}[tz];ok(tz+' own midnight',await J(()=>window.__x.target)===exp);
+ok(tz+' language',(await tx('#now'))===(loc.startsWith('es')?'Ver la medianoche':'See midnight now'),await tx('#h1a'));
+if(full){await p.click('#lang');ok('switch language',(await tx('#now'))==='Ver la medianoche'&&(await tx('#ls'))==='segundos');await p.click('#lang');
+for(const v of['corrientes','above','avenue']){await p.click('[data-view='+v+']');await p.waitForTimeout(4200);const q=await J(()=>window.__x.camera.position.toArray().map(Math.round));ok('view '+v,await p.getAttribute('[data-view='+v+']','aria-pressed')==='true',q.join())}
+await p.click('[data-view=photo]');await p.waitForTimeout(500);ok('photo shown',await J(()=>{const r=document.getElementById('real');return r.complete&&r.naturalWidth===1920&&getComputedStyle(r).display!=='none'}));await p.fill('#mix','100');ok('slider',await J(()=>document.getElementById('real').style.opacity)==='1');await p.click('[data-view=avenue]');
+await p.click('#snd');ok('sound on',(await tx('#snd'))==='Sound on');await p.click('#snd');ok('sound off',(await tx('#snd'))==='Sound off');
+await p.click('#now');const s=await J(()=>window.__x.sec);ok('preview starts near 11 s',s>9&&s<11.2,s.toFixed(1));await p.waitForTimeout(13500);ok('midnight',await J(()=>document.body.classList.contains('happy')),await tx('#year'));await p.click('#real2');ok('back to countdown',await J(()=>window.__x.sec>86400||window.__x.sec<0));
+const fit=await J(()=>[...document.querySelectorAll('button,small,h1,#clock')].filter(e=>e.offsetParent).every(e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight}));ok('all on screen 1366',fit)}
+ok(tz+' no errors',!er.length,er.slice(0,3).join(' | '));await c.close()};
+await Promise.all([run('Asia/Jerusalem','en-US',true),run('America/Argentina/Buenos_Aires','es-AR',false)]);console.log(bad?'FAILED '+bad:'ALL PASS');await b.close();S.close()});

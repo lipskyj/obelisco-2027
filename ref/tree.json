@@ -1,0 +1,2155 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.5.0",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-29T11:12:29Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 767725544,
+  "lat": -34.6041576,
+  "lon": -58.3815650,
+  "tags": {
+    "man_made": "flagpole",
+    "name": "Bandera de la Ciudad de Buenos Aires",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 4633863061,
+  "lat": -34.6098875,
+  "lon": -58.3877551,
+  "tags": {
+    "age": "mature",
+    "denotation": "park",
+    "diameter_crown": "36",
+    "genus": "Ficus",
+    "leaf_cycle": "evergreen",
+    "leaf_type": "broadleaved",
+    "monument": "tree",
+    "name": "Gomero histórico de Hipólito Yrigoyen y Sánez Peña",
+    "natural": "tree",
+    "object:street": "Hipólito Yrigoyen",
+    "species": "Ficus macrophylla"
+  }
+},
+{
+  "type": "node",
+  "id": 6487934394,
+  "lat": -34.6034282,
+  "lon": -58.3823817,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6764189342,
+  "lat": -34.5990067,
+  "lon": -58.3831524,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362495,
+  "lat": -34.5995761,
+  "lon": -58.3843276,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362496,
+  "lat": -34.5993907,
+  "lon": -58.3844590,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362497,
+  "lat": -34.5995055,
+  "lon": -58.3842552,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362498,
+  "lat": -34.5996909,
+  "lon": -58.3844402,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362499,
+  "lat": -34.5996357,
+  "lon": -58.3845395,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362500,
+  "lat": -34.5995563,
+  "lon": -58.3848318,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362501,
+  "lat": -34.5995143,
+  "lon": -58.3847648,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362502,
+  "lat": -34.5994724,
+  "lon": -58.3849069,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362503,
+  "lat": -34.6003776,
+  "lon": -58.3850545,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362504,
+  "lat": -34.6002848,
+  "lon": -58.3851886,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362505,
+  "lat": -34.6003643,
+  "lon": -58.3841050,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362506,
+  "lat": -34.5998830,
+  "lon": -58.3840728,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362507,
+  "lat": -34.6000685,
+  "lon": -58.3840889,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362508,
+  "lat": -34.6000177,
+  "lon": -58.3847889,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362509,
+  "lat": -34.5999095,
+  "lon": -58.3847594,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362510,
+  "lat": -34.6000332,
+  "lon": -58.3846548,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362511,
+  "lat": -34.5999448,
+  "lon": -58.3846414,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362512,
+  "lat": -34.6000950,
+  "lon": -58.3843383,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362513,
+  "lat": -34.5999735,
+  "lon": -58.3850974,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362514,
+  "lat": -34.5998455,
+  "lon": -58.3850759,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362515,
+  "lat": -34.5997174,
+  "lon": -58.3848801,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362532,
+  "lat": -34.6008280,
+  "lon": -58.3841586,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362533,
+  "lat": -34.6008213,
+  "lon": -58.3843034,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362534,
+  "lat": -34.6007375,
+  "lon": -58.3842417,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362535,
+  "lat": -34.6019606,
+  "lon": -58.3845609,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362536,
+  "lat": -34.6025302,
+  "lon": -58.3840459,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362537,
+  "lat": -34.6025434,
+  "lon": -58.3842230,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362538,
+  "lat": -34.6025567,
+  "lon": -58.3845609,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362539,
+  "lat": -34.6025633,
+  "lon": -58.3846843,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362540,
+  "lat": -34.6025633,
+  "lon": -58.3847970,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362541,
+  "lat": -34.6018369,
+  "lon": -58.3849418,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362542,
+  "lat": -34.6021284,
+  "lon": -58.3847809,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362543,
+  "lat": -34.6020886,
+  "lon": -58.3841533,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362544,
+  "lat": -34.6021019,
+  "lon": -58.3842927,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362545,
+  "lat": -34.6022829,
+  "lon": -58.3844000,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362546,
+  "lat": -34.6022697,
+  "lon": -58.3842391,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362684,
+  "lat": -34.6113232,
+  "lon": -58.3807951,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362685,
+  "lat": -34.6110495,
+  "lon": -58.3807388,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362686,
+  "lat": -34.6116013,
+  "lon": -58.3808300,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362687,
+  "lat": -34.6114270,
+  "lon": -58.3807334,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362688,
+  "lat": -34.6115395,
+  "lon": -58.3806851,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362689,
+  "lat": -34.6116212,
+  "lon": -58.3806932,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362690,
+  "lat": -34.6113431,
+  "lon": -58.3819002,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362691,
+  "lat": -34.6115020,
+  "lon": -58.3818961,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362704,
+  "lat": -34.6097504,
+  "lon": -58.3805792,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362705,
+  "lat": -34.6106146,
+  "lon": -58.3819109,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362712,
+  "lat": -34.6088496,
+  "lon": -58.3820115,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362713,
+  "lat": -34.6087315,
+  "lon": -58.3820208,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362714,
+  "lat": -34.6082304,
+  "lon": -58.3806395,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362715,
+  "lat": -34.6082392,
+  "lon": -58.3820289,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362716,
+  "lat": -34.6079103,
+  "lon": -58.3820075,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362717,
+  "lat": -34.6077094,
+  "lon": -58.3820692,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362718,
+  "lat": -34.6075019,
+  "lon": -58.3820397,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362719,
+  "lat": -34.6062789,
+  "lon": -58.3807736,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362720,
+  "lat": -34.6065416,
+  "lon": -58.3807441,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362721,
+  "lat": -34.6071796,
+  "lon": -58.3818680,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362722,
+  "lat": -34.6068992,
+  "lon": -58.3820772,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362723,
+  "lat": -34.6067204,
+  "lon": -58.3820906,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362741,
+  "lat": -34.6054576,
+  "lon": -58.3821604,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362742,
+  "lat": -34.6048991,
+  "lon": -58.3819216,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362743,
+  "lat": -34.6048394,
+  "lon": -58.3811036,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362744,
+  "lat": -34.6046739,
+  "lon": -58.3811357,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362745,
+  "lat": -34.6047732,
+  "lon": -58.3811948,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362746,
+  "lat": -34.6047909,
+  "lon": -58.3819780,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362747,
+  "lat": -34.6044641,
+  "lon": -58.3808917,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362748,
+  "lat": -34.6032698,
+  "lon": -58.3809990,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362749,
+  "lat": -34.6041120,
+  "lon": -58.3822234,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362750,
+  "lat": -34.6039674,
+  "lon": -58.3822462,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362751,
+  "lat": -34.6027576,
+  "lon": -58.3812752,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362752,
+  "lat": -34.6028437,
+  "lon": -58.3820960,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362753,
+  "lat": -34.6027156,
+  "lon": -58.3820638,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362754,
+  "lat": -34.6028481,
+  "lon": -58.3823025,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362755,
+  "lat": -34.6026869,
+  "lon": -58.3823307,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362756,
+  "lat": -34.5992538,
+  "lon": -58.3811438,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362757,
+  "lat": -34.5984479,
+  "lon": -58.3811974,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362758,
+  "lat": -34.5998698,
+  "lon": -58.3811384,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362759,
+  "lat": -34.6006668,
+  "lon": -58.3811304,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362760,
+  "lat": -34.6023933,
+  "lon": -58.3823629,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362797,
+  "lat": -34.5987614,
+  "lon": -58.3825815,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362798,
+  "lat": -34.5985826,
+  "lon": -58.3826163,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362799,
+  "lat": -34.5981675,
+  "lon": -58.3826217,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362800,
+  "lat": -34.5970260,
+  "lon": -58.3836007,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362801,
+  "lat": -34.5974058,
+  "lon": -58.3839977,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362802,
+  "lat": -34.5975913,
+  "lon": -58.3829328,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362803,
+  "lat": -34.5971463,
+  "lon": -58.3830241,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362804,
+  "lat": -34.5972468,
+  "lon": -58.3838796,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362805,
+  "lat": -34.5978982,
+  "lon": -58.3835095,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362806,
+  "lat": -34.5969466,
+  "lon": -58.3834613,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362807,
+  "lat": -34.5977105,
+  "lon": -58.3838475,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362808,
+  "lat": -34.5975603,
+  "lon": -58.3830053,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362819,
+  "lat": -34.5976465,
+  "lon": -58.3814683,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362820,
+  "lat": -34.5974478,
+  "lon": -58.3814898,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362821,
+  "lat": -34.5971232,
+  "lon": -58.3814898,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362834,
+  "lat": -34.5960943,
+  "lon": -58.3827732,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362835,
+  "lat": -34.5957300,
+  "lon": -58.3827773,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362836,
+  "lat": -34.5964112,
+  "lon": -58.3827652,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835362837,
+  "lat": -34.5966087,
+  "lon": -58.3827598,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835463876,
+  "lat": -34.6012198,
+  "lon": -58.3850558,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6835463877,
+  "lat": -34.6009008,
+  "lon": -58.3850947,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6836168889,
+  "lat": -34.6111223,
+  "lon": -58.3813490,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6836168890,
+  "lat": -34.6110550,
+  "lon": -58.3813516,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6836168891,
+  "lat": -34.6110914,
+  "lon": -58.3810955,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6836168892,
+  "lat": -34.6110152,
+  "lon": -58.3810942,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6836168906,
+  "lat": -34.6093474,
+  "lon": -58.3808434,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6836168907,
+  "lat": -34.6085483,
+  "lon": -58.3808997,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6836168908,
+  "lat": -34.6086189,
+  "lon": -58.3818170,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278227,
+  "lat": -34.6076388,
+  "lon": -58.3782578,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278228,
+  "lat": -34.6077624,
+  "lon": -58.3785206,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278229,
+  "lat": -34.6076432,
+  "lon": -58.3785850,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278230,
+  "lat": -34.6075593,
+  "lon": -58.3785260,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278231,
+  "lat": -34.6075461,
+  "lon": -58.3784187,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278232,
+  "lat": -34.6076167,
+  "lon": -58.3780646,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278233,
+  "lat": -34.6077668,
+  "lon": -58.3780646,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278234,
+  "lat": -34.6077359,
+  "lon": -58.3779359,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278235,
+  "lat": -34.6079567,
+  "lon": -58.3779198,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6859278236,
+  "lat": -34.6074489,
+  "lon": -58.3779681,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6918879201,
+  "lat": -34.6092945,
+  "lon": -58.3873880,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6918879202,
+  "lat": -34.6092150,
+  "lon": -58.3874202,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6918879203,
+  "lat": -34.6090958,
+  "lon": -58.3875436,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6918879204,
+  "lat": -34.6090075,
+  "lon": -58.3876723,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6918879205,
+  "lat": -34.6092282,
+  "lon": -58.3877045,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 6918879206,
+  "lat": -34.6091532,
+  "lon": -58.3878011,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 7726391766,
+  "lat": -34.6032124,
+  "lon": -58.3816206,
+  "tags": {
+    "man_made": "flagpole",
+    "name": "Bandera Nacional"
+  }
+},
+{
+  "type": "node",
+  "id": 7726452826,
+  "lat": -34.6027101,
+  "lon": -58.3818264,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric"
+  }
+},
+{
+  "type": "node",
+  "id": 7726452827,
+  "lat": -34.6029673,
+  "lon": -58.3818593,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric"
+  }
+},
+{
+  "type": "node",
+  "id": 7726452828,
+  "lat": -34.6031997,
+  "lon": -58.3818962,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric"
+  }
+},
+{
+  "type": "node",
+  "id": 7726452829,
+  "lat": -34.6033780,
+  "lon": -58.3818928,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853601,
+  "lat": -34.5979180,
+  "lon": -58.3836222,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853602,
+  "lat": -34.5979247,
+  "lon": -58.3836919,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853603,
+  "lat": -34.5979335,
+  "lon": -58.3837885,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853604,
+  "lat": -34.5979423,
+  "lon": -58.3838743,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853605,
+  "lat": -34.5978496,
+  "lon": -58.3839655,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853606,
+  "lat": -34.5978054,
+  "lon": -58.3839655,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853607,
+  "lat": -34.5977569,
+  "lon": -58.3839709,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853608,
+  "lat": -34.5975383,
+  "lon": -58.3839923,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853609,
+  "lat": -34.5975008,
+  "lon": -58.3839977,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853610,
+  "lat": -34.5973550,
+  "lon": -58.3840030,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853611,
+  "lat": -34.5972954,
+  "lon": -58.3840030,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853612,
+  "lat": -34.5972380,
+  "lon": -58.3840084,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853613,
+  "lat": -34.5971696,
+  "lon": -58.3840138,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853614,
+  "lat": -34.5970945,
+  "lon": -58.3840191,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853615,
+  "lat": -34.5969951,
+  "lon": -58.3839494,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561853616,
+  "lat": -34.5969885,
+  "lon": -58.3838850,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860717,
+  "lat": -34.5969797,
+  "lon": -58.3838046,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860718,
+  "lat": -34.5969753,
+  "lon": -58.3837402,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860719,
+  "lat": -34.5969709,
+  "lon": -58.3836544,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860720,
+  "lat": -34.5969576,
+  "lon": -58.3835417,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860721,
+  "lat": -34.5970548,
+  "lon": -58.3833861,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860722,
+  "lat": -34.5969400,
+  "lon": -58.3833164,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860723,
+  "lat": -34.5969400,
+  "lon": -58.3832520,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860724,
+  "lat": -34.5969355,
+  "lon": -58.3831823,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860725,
+  "lat": -34.5969267,
+  "lon": -58.3830696,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860726,
+  "lat": -34.5969223,
+  "lon": -58.3829838,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860727,
+  "lat": -34.5970415,
+  "lon": -58.3829570,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860728,
+  "lat": -34.5971033,
+  "lon": -58.3829570,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860729,
+  "lat": -34.5971784,
+  "lon": -58.3829516,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860730,
+  "lat": -34.5972446,
+  "lon": -58.3829516,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860731,
+  "lat": -34.5973330,
+  "lon": -58.3829409,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860732,
+  "lat": -34.5975162,
+  "lon": -58.3829302,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860733,
+  "lat": -34.5976928,
+  "lon": -58.3829248,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860734,
+  "lat": -34.5978496,
+  "lon": -58.3829811,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860735,
+  "lat": -34.5978540,
+  "lon": -58.3830428,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860736,
+  "lat": -34.5978651,
+  "lon": -58.3831233,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860737,
+  "lat": -34.5978673,
+  "lon": -58.3831930,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860738,
+  "lat": -34.5978761,
+  "lon": -58.3832681,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 9561860739,
+  "lat": -34.5978849,
+  "lon": -58.3833271,
+  "tags": {
+    "denotation": "urban",
+    "genus": "Tipuana",
+    "leaf_cycle": "semi_deciduous",
+    "leaf_type": "broadleaved",
+    "natural": "tree",
+    "species": "Tipuana tipu",
+    "taxon": "Tipuana tipu"
+  }
+},
+{
+  "type": "node",
+  "id": 11103277194,
+  "lat": -34.6108517,
+  "lon": -58.3787363,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103277195,
+  "lat": -34.6110371,
+  "lon": -58.3786934,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103277196,
+  "lat": -34.6110548,
+  "lon": -58.3784252,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103277197,
+  "lat": -34.6108296,
+  "lon": -58.3784493,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103277198,
+  "lat": -34.6107126,
+  "lon": -58.3787122,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103371808,
+  "lat": -34.6105934,
+  "lon": -58.3775883,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103371809,
+  "lat": -34.6107700,
+  "lon": -58.3776473,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103393373,
+  "lat": -34.6105581,
+  "lon": -58.3790314,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103393374,
+  "lat": -34.6114356,
+  "lon": -58.3810122,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103393375,
+  "lat": -34.6115989,
+  "lon": -58.3809692,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103393381,
+  "lat": -34.6099543,
+  "lon": -58.3807962,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11103393382,
+  "lat": -34.6103473,
+  "lon": -58.3807466,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11518527938,
+  "lat": -34.6027627,
+  "lon": -58.3832956,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 11518623054,
+  "lat": -34.6039840,
+  "lon": -58.3814093,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric"
+  }
+},
+{
+  "type": "node",
+  "id": 11518623055,
+  "lat": -34.6039889,
+  "lon": -58.3817366,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric"
+  }
+},
+{
+  "type": "node",
+  "id": 11518623056,
+  "lat": -34.6037108,
+  "lon": -58.3818130,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric"
+  }
+},
+{
+  "type": "node",
+  "id": 11518623057,
+  "lat": -34.6036964,
+  "lon": -58.3814127,
+  "tags": {
+    "highway": "street_lamp",
+    "lamp_mount": "bent_mast",
+    "lamp_type": "electric"
+  }
+},
+{
+  "type": "node",
+  "id": 11518679075,
+  "lat": -34.6041518,
+  "lon": -58.3814053,
+  "tags": {
+    "man_made": "flagpole"
+  }
+},
+{
+  "type": "node",
+  "id": 13246657443,
+  "lat": -34.6008047,
+  "lon": -58.3842421,
+  "tags": {
+    "denotation": "urban",
+    "leaf_type": "broadleaved",
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14182611838,
+  "lat": -34.5995461,
+  "lon": -58.3899193,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953032,
+  "lat": -34.6096174,
+  "lon": -58.3874341,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953033,
+  "lat": -34.6096758,
+  "lon": -58.3875051,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953034,
+  "lat": -34.6097683,
+  "lon": -58.3879486,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953035,
+  "lat": -34.6098663,
+  "lon": -58.3879478,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953036,
+  "lat": -34.6098329,
+  "lon": -58.3878177,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953037,
+  "lat": -34.6097919,
+  "lon": -58.3877281,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953038,
+  "lat": -34.6097293,
+  "lon": -58.3877974,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953039,
+  "lat": -34.6097147,
+  "lon": -58.3876892,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953040,
+  "lat": -34.6093344,
+  "lon": -58.3882528,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953041,
+  "lat": -34.6091884,
+  "lon": -58.3887461,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953042,
+  "lat": -34.6091828,
+  "lon": -58.3886143,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953043,
+  "lat": -34.6091807,
+  "lon": -58.3885392,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953044,
+  "lat": -34.6092781,
+  "lon": -58.3885383,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953045,
+  "lat": -34.6092739,
+  "lon": -58.3886042,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953046,
+  "lat": -34.6093205,
+  "lon": -58.3886101,
+  "tags": {
+    "natural": "tree"
+  }
+},
+{
+  "type": "node",
+  "id": 14231953048,
+  "lat": -34.6092829,
+  "lon": -58.3887081,
+  "tags": {
+    "natural": "tree"
+  }
+}
+
+  ]
+}
